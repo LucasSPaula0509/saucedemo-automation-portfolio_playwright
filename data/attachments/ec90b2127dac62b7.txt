@@ -1,0 +1,2 @@
+2026-12-04T20:10:38.980828 ERROR Permissions policy violation: unload is not allowed in this document.
+2026-12-04T20:10:39.050976 VERBOSE [DOM] Input elements should have autocomplete attributes (suggested: "current-password"): (More info: https://goo.gl/9p2vKq) %o
