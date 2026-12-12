@@ -1,0 +1,376 @@
+"DESCRIPTION","DURATION IN MS","NAME","PARENT SUITE","START TIME","STATUS","STOP TIME","SUB SUITE","SUITE","TEST CLASS","TEST METHOD"
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","5314","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","284","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","493","Remover um produto dentro do carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","464","Estado do carrinho é mantido entre o detalhe e a lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","347","Detalhe do produto exibe as mesmas informações do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","1253","Logout pelo menu lateral","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","229","Acesso direto a páginas internas sem autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","621","Cálculo de subtotal, imposto de 8% e total","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","547","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","283","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","464","Remover um produto pela lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","2269","Link ""About"" direciona para o site da Sauce Labs","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","301","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","396","Adicionar um produto ao carrinho pela lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","357","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","1298","Reset App State esvazia o carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","283","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","286","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","290","Atributos do cookie de sessão após o login","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","339","Ordenação por menor preço","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","225","Acesso direto a páginas internas sem autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","362","Botão do produto muda para ""Remove"" após adicioná-lo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","251","Login com campos obrigatórios não preenchidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","247","Campo de senha mascara os caracteres digitados","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","11486","Reset App State restaura os botões dos produtos","","2026-12-12","failed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","274","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","547","Remover um produto dentro do carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","331","Ordenação por maior preço","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","413","Remover um produto pela lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","272","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","557","Resumo exibe forma de pagamento e entrega","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","186","Acesso direto a páginas internas sem autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","529","Checkout bloqueado com carrinho vazio","","2026-12-12","failed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","427","Ordenação padrão do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","348","Ordenação por nome de Z a A","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","686","Voltar para os produtos após concluir a compra","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","496","Opções disponíveis no menu lateral","","2026-12-12","failed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","5362","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","302","Login com usuário bloqueado","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","347","Botão do produto muda para ""Remove"" após adicioná-lo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","2252","Link ""About"" direciona para o site da Sauce Labs","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","1259","Sessão encerrada após logout impede retorno à área logada","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","413","Retorno do detalhe para a lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","563","Resumo exibe forma de pagamento e entrega","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","201","Preenchimento automático do campo de senha","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","411","Continuar comprando a partir do carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","137","Acesso via HTTP é redirecionado para HTTPS","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","402","Ordenação padrão do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","413","Adicionar um produto ao carrinho pela página de detalhe","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","286","Login com campos obrigatórios não preenchidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","488","Estado do carrinho é mantido entre o detalhe e a lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","307","Login com credenciais válidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","181","Acesso direto a páginas internas sem autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","443","Carrinho lista os produtos adicionados","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","551","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","540","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","596","Concluir a compra","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","591","Concluir a compra","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","375","Detalhe do produto exibe as mesmas informações do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","309","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","714","Adicionar um produto ao carrinho pela lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","441","Continuar comprando a partir do carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","524","Cancelar no formulário de informações retorna ao carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","2","Cabeçalhos de segurança da página de login","","2026-12-12","skipped","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","285","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","488","Carrinho lista os produtos adicionados","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","261","Login com campos obrigatórios não preenchidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","195","Campo de senha mascara os caracteres digitados","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","1298","Sessão encerrada após logout impede retorno à área logada","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","583","Cálculo de subtotal, imposto de 8% e total","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","577","Cancelar no formulário de informações retorna ao carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","651","Cálculo de subtotal, imposto de 8% e total","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","630","Cálculo de subtotal, imposto de 8% e total","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","376","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","701","Cancelar no resumo retorna aos produtos mantendo o carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","552","Avançar para o resumo com dados válidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","383","Contador do carrinho some quando o último produto é removido","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","397","Exibição do catálogo após autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","515","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","143","Cabeçalhos de segurança da página de login","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","572","Avançar para o resumo com dados válidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","278","Login com campos obrigatórios não preenchidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","541","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","354","Detalhe do produto exibe as mesmas informações do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","579","Carrinho é esvaziado após concluir a compra","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","321","Login com credenciais válidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","236","Acesso direto a páginas internas sem autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","180","Acesso via HTTP é redirecionado para HTTPS","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","434","Ordenação volta ao padrão ao retornar do detalhe do produto","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","476","Iniciar o checkout a partir do carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","446","Iniciar o checkout a partir do carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","504","Adicionar um produto ao carrinho pela página de detalhe","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","732","Voltar para os produtos após concluir a compra","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","1340","Reset App State esvazia o carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","351","Ordenação por maior preço","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","1300","Logout pelo menu lateral","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","318","Atributos do cookie de sessão após o login","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","253","Login com campos obrigatórios não preenchidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","435","Contador do carrinho acumula vários produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","534","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","312","Login com campos obrigatórios não preenchidos","","2026-12-12","passed","2026-12-12","","","",""
+"Como responsável pela qualidade da loja Swag Labs
+Quero observar as proteções de transporte, sessão e navegador
+Para registrar riscos sem atacar o site","174","Preenchimento automático do campo de senha","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","287","Login com usuário bloqueado","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","374","Detalhe do produto exibe as mesmas informações do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","600","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","365","Detalhe do produto exibe as mesmas informações do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","179","Acesso direto a páginas internas sem autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","791","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","292","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","461","Exibição do catálogo após autenticação","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","335","Ordenação por menor preço","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","311","Login com credenciais inválidas","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","289","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","379","Detalhe do produto exibe as mesmas informações do catálogo","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente da loja Swag Labs
+Quero me autenticar com minhas credenciais
+Para acessar o catálogo de produtos e realizar compras","307","Login com perfis de usuário aceitos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","411","Retorno do detalhe para a lista de produtos","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","512","Validação dos campos obrigatórios do checkout","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","397","Contador do carrinho some quando o último produto é removido","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","436","Ordenação volta ao padrão ao retornar do detalhe do produto","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","618","Cancelar no resumo retorna aos produtos mantendo o carrinho","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero informar meus dados e confirmar o pedido
+Para concluir a compra dos produtos do carrinho","940","Carrinho é esvaziado após concluir a compra","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","444","Carrinho mantém os produtos após recarregar a página","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero visualizar, ordenar e detalhar os produtos
+Para escolher o que desejo comprar","341","Ordenação por nome de Z a A","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","477","Carrinho mantém os produtos após recarregar a página","","2026-12-12","passed","2026-12-12","","","",""
+"Como cliente autenticado no Swag Labs
+Quero adicionar e remover produtos do carrinho
+Para montar o pedido que desejo finalizar","408","Contador do carrinho acumula vários produtos","","2026-12-12","passed","2026-12-12","","","",""
